@@ -1,6 +1,6 @@
 # Functional Storage Digital Redstone Addon
 
-NeoForge addon for **Functional Storage** that adds a per-drawer redstone mode toggle with a digital output mode.
+NeoForge addon for **Functional Storage** that adds a per-drawer redstone mode toggle with a digital output mode. Perfect for Modpacks like ATM where most of the other items with redstone compatibility use digital signals. For example when connecting to a pipe from the Pipez mod. 
 
 ## Features
 
